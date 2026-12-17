@@ -83,8 +83,8 @@ function ProgressBar({ percent }: { percent: number }) {
   return (
     <div className="h-1.5 w-full overflow-hidden rounded-full bg-bg-primary">
       <div
-        className="h-full rounded-full bg-accent-cta transition-all duration-300"
-        style={{ width: `${Math.min(percent, 100)}%` }}
+        className="h-full w-full origin-left bg-accent-cta transition-transform duration-300"
+        style={{ transform: `scaleX(${Math.min(percent, 100) / 100})` }}
       />
     </div>
   );
